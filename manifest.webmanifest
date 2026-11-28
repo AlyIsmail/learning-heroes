@@ -1,0 +1,17 @@
+{
+  "name": "أبطال المعرفة",
+  "short_name": "أبطال المعرفة",
+  "description": "لعبة تعليمية للأطفال: الحروف العربية والإنجليزية والأرقام والحركات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#8fd8ff",
+  "theme_color": "#8fd8ff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
